@@ -1,0 +1,6 @@
+{
+  "name": "Mô Phỏng Hình Chóp Tam Giác Đều",
+  "description": "Phần mềm mô phỏng hình học 3D tương tác hình chóp tam giác đều dành cho học sinh THCS theo Chương trình GDPT 2018.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
